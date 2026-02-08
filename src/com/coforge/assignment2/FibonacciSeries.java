@@ -1,0 +1,26 @@
+package com.coforge.assignment2;
+import java.util.Scanner;
+
+public class FibonacciSeries {
+
+	public static void main(String[] args) {
+		int n, first = 0, second = 1, next;
+		
+		Scanner sc = new Scanner(System.in);
+		System.out.print("Enter the number of terms: ");
+		n = sc.nextInt();
+		
+		System.out.print("Fibonacci Series: ");
+		
+		for(int i = 1; i <= n; i++) {
+			System.out.println(first + " ");
+			next = first + second;
+			first = second;
+			second = next;
+		}
+		
+		sc.close();
+
+	}
+
+}
